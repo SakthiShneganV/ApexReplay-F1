@@ -75,8 +75,8 @@ Recently added support for Qualifying session replays with telemetry visualizati
 ## Requirements
 
 - Python 3.11+
-- [FastF1](https://github.com/theOehrly/Fast-F1)
-- [Arcade](https://api.arcade.academy/en/latest/)
+- [FastF1]
+- [Arcade]
 - numpy
 
 Install dependencies:
@@ -224,9 +224,7 @@ The `PitWallWindow` base class handles all telemetry stream connection logic aut
 - Proper cleanup on window close
 - Simple API - just implement `setup_ui()` and `on_telemetry_data()`
 
-**Documentation & Examples:**
-- See [docs/PitWallWindow.md](./docs/PitWallWindow.md) for complete guide
-- See [docs/InsightsMenu.md](./docs/InsightsMenu.md) for adding insights to the menu
+**Examples:**
 - Run the example: `python -m src.gui.example_pit_wall_window`
 - Test the menu: `python -m src.gui.insights_menu`
 
@@ -236,8 +234,6 @@ The `PitWallWindow` base class handles all telemetry stream connection logic aut
 - Adjust telemetry processing in `src/f1_data.py`.
 - Create custom telemetry windows using `PitWallWindow` base class (see above).
 
-
-Please see [roadmap.md](./roadmap.md) for planned features and project vision.
 
 # Known Issues
 
